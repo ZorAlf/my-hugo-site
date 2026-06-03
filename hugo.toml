@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://ZorAlf.github.io/my-hugo-site/'
 languageCode = 'en-us'
 title = 'My Site'
 theme = 'ananke'
